@@ -48,7 +48,7 @@ Interested in low-level audio, embedded systems, and the kind of C that requires
 
 <div align="center"> 
    <a href="https://github.com/vincent-lafouasse">
-     <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vincent-lafouasse&langs_count=4&theme=github_dark&hide=html,css,lua,cmake,shell,makefile,jupyter%20notebook,python&v=2" alt="Poss's GitHub languages" height="200"/>
+     <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vincent-lafouasse&langs_count=4&theme=github_dark&hide=html,css,lua,cmake,shell,makefile,jupyter%20notebook,python&size_weight=0.5&count_weight=0.5&v=3" alt="Poss's GitHub languages" height="200"/>
    </a>
    <a href="https://github.com/vincent-lafouasse">
        <img align="center" src="https://github-stats-extended.vercel.app/api/?username=vincent-lafouasse&theme=github_dark&show_icons=true&include_all_commits=true" alt="Poss's GitHub page" height="200"/>
